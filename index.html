@@ -3,64 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Görkem Zeybek</title>
-<meta name="description" content="Görkem Zeybek: çocuk animasyonu, video prodüksiyon ve kurgu. Portfolyo ve özgeçmiş.">
+<title>Görkem Zeybek, çocuklar için çizgi filmler</title>
+<meta name="description" content="Görkem Zeybek’in çocuklar için yaptığı çizgi filmler, dans eden karakterleri ve özgeçmişi.">
+<meta name="theme-color" content="#4cc3f7">
+<meta property="og:title" content="Görkem Zeybek, çocuklar için çizgi filmler">
+<meta property="og:image" content="https://gorkem.stagingarea.online/media/zero-kahvalti.jpg">
+<link rel="icon" href="karakter/zero-simge.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#10163f);--ink:light-dark(#151a45,#eef1ff);--mute:light-dark(#4b5180,#b9c0ee);--line:light-dark(#d9dcf0,#313a78);--deep:#24308f;--deep2:#1b2473;--sun:#ffd03b}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#1c1f5c;--mute:#4d5288;--line:#dfe3f7;--deep:#2333a8;--sun:#ffc928;--coral:#ff5a4e;--grass:#3b9a3f}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:20px;scroll-behavior:smooth}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
-h1{font-size:clamp(34px,4.4vw,60px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:23px;font-weight:600}
-p{margin:0;max-width:62ch}
-a{color:inherit}
-a:focus-visible,video:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-img,video{display:block;width:100%;border-radius:14px}
-video{background:#0b0f30}
-.in{max-width:1240px;margin:auto}
-.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}
-.deep{background:var(--deep);color:#fff}
-.hero{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
-.hero>img{height:100%;min-height:560px;object-fit:cover;object-position:52% 40%;min-height:560px;object-fit:cover;object-position:50% 40%;border-radius:0}
-.say{padding:clamp(24px,3vw,40px) clamp(20px,4vw,64px) clamp(32px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;gap:22px}
-nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:auto}
-nav a{padding:10px 0;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.me{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}.me img{width:clamp(104px,11vw,156px);height:auto;aspect-ratio:1;border-radius:50%;flex:none;box-shadow:0 0 0 4px var(--sun)}
-.edu b{font-weight:600;color:var(--sun)}
-.date{font-weight:600}.lead .date{margin-bottom:8px}
-.job{font:600 clamp(20px,2.2vw,26px)/1.25 "Baloo 2",sans-serif;color:var(--sun)}
-.go{display:flex;flex-wrap:wrap;gap:12px}
-.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;font-weight:600;text-decoration:none;background:var(--sun);color:#151a45}
-.go a+a{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
-.head{display:grid;gap:12px;margin-bottom:32px}
-.head p{color:var(--mute)}.deep .head p{color:#dfe3ff}
-.lead{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center;margin-bottom:44px}
-.lead h3{font-size:30px;margin-bottom:12px}
-.g{display:grid;gap:32px 24px}
-.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.job,.say p{text-wrap:pretty}.job{text-wrap:balance}
-article{display:flex;flex-direction:column;gap:8px}
-article h3{margin-top:8px}
-article video,article>img{aspect-ratio:16/9;object-fit:cover}
+h1,h2,h3{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,68px)}h2{font-size:clamp(34px,4.2vw,54px)}h3{font-size:24px;font-weight:700;line-height:1.15}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+img,video{display:block;width:100%}
+.in{max-width:1240px;margin:auto;position:relative}
+.band{overflow:clip;padding:clamp(48px,6vw,92px) max(5vw,16px)}
+.head{display:grid;gap:10px;margin-bottom:clamp(24px,3vw,40px)}
+
+/* açılış */
+.sahne{position:relative;min-height:min(100svh,920px);display:flex;flex-direction:column;overflow:clip;background:linear-gradient(#3fbaf5,#a9e4ff 62%,#e6f8ff);isolation:isolate}
+.manzara{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px 24px;padding:14px max(5vw,16px)}
+nav a{padding:10px 0;font-weight:600;text-decoration:none}@media(max-width:900px){nav .az{display:none}}nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
+nav .ad{display:flex;align-items:center;gap:12px;margin-right:auto;font:800 24px/1 "Baloo 2",sans-serif}
+nav .ad img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 4px #fff}
+.soz{padding:clamp(10px,3vh,34px) max(5vw,16px) 0;display:grid;justify-items:center;gap:16px;text-align:center}
+.soz h1{max-width:16ch}.soz p{max-width:46ch;font-size:19px;font-weight:600}
+.go{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.go a,.go button{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:3px 26px 0;border:0;border-radius:27px;font:700 20px/1 "Baloo 2",sans-serif;text-decoration:none;background:#fff;color:var(--ink);box-shadow:0 5px 0 #1c1f5c2e;transition:transform .12s,box-shadow .12s}
+.go a:active,.go button:active{transform:translateY(4px);box-shadow:0 1px 0 #1c1f5c2e}
+.go .ana{background:var(--coral);color:#fff;box-shadow:0 5px 0 #c93a30;font-size:22px}
+.go [aria-pressed=true]{background:var(--sun)}
+.oyun{position:relative;flex:1;min-height:clamp(320px,48svh,500px);margin-top:10px}
+.k{position:absolute;left:var(--x);bottom:var(--b);height:min(var(--h),var(--v,99em));transform:translateX(-50%);z-index:1;cursor:pointer}
+.k canvas{position:absolute;bottom:0;pointer-events:none;max-width:none}
+.arka{z-index:-1}
+.tepecik{display:none;position:absolute;left:0;bottom:0;width:100%;height:52%;z-index:-1}.cimen,.cicek{position:absolute;left:0;bottom:0;width:100%;height:23%;z-index:0;pointer-events:none}
+.don{transform-origin:0 0;animation:don 9s linear infinite}.yavas{animation-duration:60s}
+@keyframes don{to{transform:rotate(360deg)}}
+.bulut{animation:suz 26s ease-in-out infinite alternate}.b2{animation-duration:38s;animation-direction:alternate-reverse}.b3{animation-duration:31s}
+@keyframes suz{from{transform:translateX(-50px)}to{transform:translateX(70px)}}
+.balon{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.balon i{position:absolute;top:100%;width:calc(74px*var(--b));height:calc(90px*var(--b));border-radius:50% 50% 48% 48%/56% 56% 44% 44%;background:radial-gradient(circle at 32% 26%,#ffffffb0 0 9%,#fff0 10%),var(--c);animation:uc var(--d) linear calc(var(--g)*-1) infinite}
+.balon i::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:70px;background:#ffffffc0}
+@keyframes uc{from{transform:translate(0,0)}50%{transform:translate(34px,-68svh)}to{transform:translate(0,-136svh)}}
+
+/* filmler */
+#filmler{background:var(--sun)}
+.tv{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,3.4vw,56px);align-items:start;margin-top:clamp(120px,13vw,170px)}
+.kasa{position:relative;background:var(--coral);border-radius:44px;padding:clamp(12px,1.8vw,26px);box-shadow:inset 0 -14px 0 #d9433a,0 10px 0 #0000001a}
+.kasa::before,.kasa::after{content:"";position:absolute;bottom:-30px;width:74px;height:40px;background:#8a3a1d;border-radius:0 0 18px 18px;z-index:-1}.kasa::before{left:14%;transform:skewX(12deg)}.kasa::after{right:14%;transform:skewX(-12deg)}
+.kasa{z-index:0}
+.kasa video{aspect-ratio:16/9;object-fit:cover;border-radius:28px;background:#0f1240}
+.dugme{display:flex;align-items:center;gap:14px;padding:14px 10px 12px;color:#fff;font:700 18px/1.1 "Baloo 2",sans-serif}
+.dugme b{width:26px;height:26px;border-radius:50%;background:var(--sun);box-shadow:inset -4px -4px 0 #e0a50f}.dugme b+b{background:#fff;box-shadow:inset -4px -4px 0 #d5d9ee}
+.anten{position:absolute;left:16%;bottom:calc(100% - 6px);width:150px;z-index:-1}
+.tepe{left:auto;right:4%;bottom:calc(100% - 5px);height:clamp(130px,14.5vw,190px);transform:none}
+.yazi{margin-top:44px;display:grid;gap:8px}.yazi .ne{font-size:19px}
+.date{font-weight:600}.role{font-size:16px;opacity:.86}
+.liste{display:grid;gap:12px}
+.liste button{display:grid;grid-template-columns:minmax(0,132px) minmax(0,1fr);gap:16px;align-items:center;text-align:left;padding:10px;border:0;border-radius:24px;background:#ffdf7c;transition:background .15s}
+.liste button:hover{background:#fff3c9}.liste button[aria-pressed=true]{background:#fff}
+.liste img{aspect-ratio:16/9;object-fit:cover;border-radius:16px}
+.liste h3{font-size:22px}
+.sira{margin-top:clamp(48px,6vw,76px)}.sira h3{font-size:clamp(26px,2.6vw,32px);margin-bottom:20px}
+.sira div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.sira figure{margin:0}.sira img{aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #fff}
+.sira figcaption{margin-top:10px;text-align:center;line-height:1.3}.sira b{display:block;font:700 19px/1.15 "Baloo 2",sans-serif}
+
+/* karakterler */
+#karakterler{background:var(--deep);color:#fff}#karakterler :focus-visible{outline-color:var(--sun)}
+.kadro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(56px,6vw,84px) clamp(14px,2.4vw,34px);padding-top:44px}
+.kadro button{border:0;background:none;padding:0;display:grid;justify-items:center;align-content:start;gap:4px;text-align:center}
+.daire{position:relative;width:100%;aspect-ratio:1;display:block;margin-bottom:16px}
+.daire::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--c)}
+.alt{position:absolute;inset:-40% -14% 0;border-radius:0 0 50% 50%/0 0 36% 36%;clip-path:inset(-10% -10% 0 -10% round 0 0 50% 50%/0 0 36% 36%)}
+.kadro h3{font-size:clamp(20px,1.9vw,26px)}.kadro p{font-size:16px;color:#dfe5ff}
+
+/* diğer işler */
+.g{display:grid;gap:36px 26px}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+article{display:flex;flex-direction:column;gap:6px}article h3{margin-top:10px;font-size:23px}
+article video{aspect-ratio:16/9;object-fit:cover;border-radius:22px;background:#0f1240}
 .tall video{aspect-ratio:9/16;max-height:600px}
-.role{font-size:15px;color:var(--mute)}.deep .role{color:#dfe3ff}
-.sub{margin:52px 0 22px;font-size:26px}
+.sub{margin:56px 0 22px;font-size:28px}.role{color:inherit}
+
+/* özgeçmiş */
+#ozgecmis{background:#dff4ff}
+.ben{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center;margin-bottom:clamp(36px,5vw,64px)}
+.ben img{height:auto;aspect-ratio:1;object-fit:cover;width:clamp(120px,17vw,220px);border-radius:50%;border:8px solid #fff}
+.ben div{display:grid;gap:14px}.ben p{font-size:19px;max-width:58ch}
 .cv{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
-.cv h3{font-size:26px;margin-bottom:18px}
-.xp{padding:20px 0;border-top:2px solid var(--line)}
-.xp b{display:block;font:600 21px/1.25 "Baloo 2",sans-serif}
-.xp span{color:var(--mute)}
-.xp ul{margin:10px 0 0;padding-left:20px}
-.side>div+div{margin-top:36px}
-dl{margin:0}dt{font-weight:600}dd{margin:0 0 14px;color:var(--mute)}
-.call{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;column-gap:64px;gap:24px;margin-top:32px}
-.call a{font:600 clamp(18px,2vw,24px)/1.4 "Baloo 2",sans-serif;text-underline-offset:6px;overflow-wrap:anywhere;display:block;padding:6px 0}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero>img{order:-1;min-height:0;height:min(52vw,420px)}.lead,.cv{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.call{grid-template-columns:minmax(0,1fr);gap:12px}}
-@media(max-width:560px){.g3,.g2{grid-template-columns:minmax(0,1fr)}.tall video{max-height:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.go button{font:600 17px/1 Figtree,"Segoe UI",sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:#fff;color:#151a45;cursor:pointer}
+.cv h3{font-size:28px;margin-bottom:18px}
+.xp{padding:20px 0;border-top:3px solid #fff}.xp b{display:block;font:700 21px/1.25 "Baloo 2",sans-serif}.xp span{color:var(--mute)}.xp ul{margin:10px 0 0;padding-left:20px}
+.side>div+div{margin-top:36px}dl{margin:0}dt{font-weight:600}dd{margin:0 0 14px;color:var(--mute)}
+
+/* iletişim */
+footer{position:relative;background:linear-gradient(#141a5e,#3a3fa6);color:#fff;overflow:clip;isolation:isolate;padding:clamp(48px,6vw,92px) max(5vw,16px) 0}footer :focus-visible{outline-color:var(--sun)}
+.gece{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.call{display:grid;gap:4px;margin-top:20px;justify-items:start}
+.call a{font:700 clamp(19px,2.3vw,30px)/1.35 "Baloo 2",sans-serif;text-underline-offset:6px;overflow-wrap:anywhere;padding:7px 0}
+footer .oyun{min-height:clamp(240px,30vw,360px);margin:0 calc(-1*max(5vw,16px))}
+
+@media(max-width:900px){.sahne .k{height:min(var(--h),calc(var(--v)*1.35))}.tv{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.cv{grid-template-columns:minmax(0,1fr)}.sira div{grid-template-columns:repeat(3,minmax(0,1fr))}.kadro{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){nav{gap:0 18px;justify-content:center}nav .ad{width:100%;margin:0;justify-content:center}nav a:not(.ad){font-size:16px}.soz p{font-size:17px}.go a,.go button{min-height:48px;padding:2px 20px 0;font-size:18px}.go .ana{font-size:19px}
+.genis{display:none}.sahne .k{left:var(--mx);height:min(var(--h),var(--mv))}.sahne .arka{bottom:44%}.tepecik{display:block!important}.sahne{min-height:min(100svh,860px)}.sahne .oyun{min-height:370px}
+.g3,.g2{grid-template-columns:minmax(0,1fr)}.tall video{max-height:none}.kasa{border-radius:30px}.kasa video{border-radius:20px}.anten{width:96px;left:10%}.ben{grid-template-columns:minmax(0,1fr)}.kadro p{font-size:15px}.liste button{grid-template-columns:minmax(0,112px) minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.don,.bulut,.balon i{animation:none}.balon{display:none}}
 #asistan[hidden],#as-asks[hidden]{display:none}
 #asistan{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:20;width:min(380px,calc(100vw - 32px));max-height:calc(100dvh - 40px);overflow:auto;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:20px;background:var(--bg);color:var(--ink);border:2px solid var(--line);box-shadow:0 18px 50px #0006}
 #asistan .top{display:flex;align-items:center;gap:14px}
@@ -85,35 +140,56 @@ dl{margin:0}dt{font-weight:600}dd{margin:0 0 14px;color:var(--mute)}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="say">
-    <nav aria-label="Sayfa bölümleri"><a href="#cocuk">Çocuk işleri</a><a href="#video">Video işleri</a><a href="#ozgecmis">Özgeçmiş</a><a href="#iletisim">İletişim</a></nav>
-    <div class="me"><img src="media/gorkem.jpg" alt="Görkem Zeybek" width="640" height="640"><div><h1>Görkem Zeybek</h1>
-    <p class="job">Çocuk animasyonu, video prodüksiyon ve kurgu</p></div></div>
-    <p class="edu"><b>Kimya lisans</b> Anadolu Üniversitesi<br><b>Biyokimya yüksek lisans</b> İstanbul Üniversitesi</p>
-    <p>2022’den beri video ve sosyal medya içerikleri üretiyorum. Bilim eğitimimle enerji, kimya ve çevre konularını çocukların severek izleyeceği karakterlere ve kısa hikâyelere dönüştürüyorum. Bu sayfadaki işlerin senaryosu, görsel üretimi, animasyonu ve kurgusu bana ait.</p>
-    <div class="go"><a href="#cocuk">İşleri izle</a><a href="#ozgecmis">Özgeçmişi gör</a><button type="button" data-asistan>Asistanla konuş</button></div>
+<header class="sahne">
+  <svg class="manzara" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g transform="translate(1312 330)"><g class="don yavas" fill="#ffd94a"><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(0)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(30)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(60)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(90)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(120)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(150)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(180)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(210)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(240)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(270)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(300)"/><path d="M-13 -122L0 -168L13 -122Z" transform="rotate(330)"/></g><circle r="104" fill="#ffcf2b"/><path d="M60 -85A104 104 0 0 1 -40 96A118 118 0 0 0 60 -85Z" fill="#ffb81f"/><g fill="#5a3410"><ellipse cx="-32" cy="-12" rx="9" ry="13"/><ellipse cx="32" cy="-12" rx="9" ry="13"/></g><path d="M-34 24Q0 62 34 24" fill="none" stroke="#5a3410" stroke-width="8" stroke-linecap="round"/><g fill="#ff8f5a"><circle cx="-56" cy="18" r="13"/><circle cx="56" cy="18" r="13"/></g></g><g class="bulut"><g transform="translate(250 190) scale(1.15)" ><path d="M-92 26a34 34 0 0 1 6-67a50 50 0 0 1 90-20a40 40 0 0 1 62 24a32 32 0 0 1 18 63Z" fill="#fff"/><path d="M-92 26a34 34 0 0 1-22-20c40 16 150 14 214-6a32 32 0 0 1-16 26Z" fill="#d5ecfb"/></g></g><g class="bulut b2"><g transform="translate(980 120) scale(0.8)" ><path d="M-92 26a34 34 0 0 1 6-67a50 50 0 0 1 90-20a40 40 0 0 1 62 24a32 32 0 0 1 18 63Z" fill="#fff"/><path d="M-92 26a34 34 0 0 1-22-20c40 16 150 14 214-6a32 32 0 0 1-16 26Z" fill="#d5ecfb"/></g></g><g class="bulut b3"><g transform="translate(1215 480) scale(0.55)" ><path d="M-92 26a34 34 0 0 1 6-67a50 50 0 0 1 90-20a40 40 0 0 1 62 24a32 32 0 0 1 18 63Z" fill="#fff"/><path d="M-92 26a34 34 0 0 1-22-20c40 16 150 14 214-6a32 32 0 0 1-16 26Z" fill="#d5ecfb"/></g></g><g class="bulut b2"><g transform="translate(60 420) scale(0.7)" ><path d="M-92 26a34 34 0 0 1 6-67a50 50 0 0 1 90-20a40 40 0 0 1 62 24a32 32 0 0 1 18 63Z" fill="#fff"/><path d="M-92 26a34 34 0 0 1-22-20c40 16 150 14 214-6a32 32 0 0 1-16 26Z" fill="#d5ecfb"/></g></g>
+<path d="M0 640C180 540 330 560 520 620S900 520 1130 590S1450 560 1600 600V900H0Z" fill="#a6dd84"/>
+<g transform="translate(170 430) scale(0.8)"><path d="M-25 0L-40 270H40L25 0Z" fill="#ffe9d2"/><path d="M4 0L10 270H40L25 0Z" fill="#f3cfae"/><g stroke="#e8862b" stroke-width="5" fill="none"><path d="M-10 46V256M10 46V256"/><path d="M-9 60h18" /><path d="M-9 82h18" /><path d="M-9 104h18" /><path d="M-9 126h18" /><path d="M-9 148h18" /><path d="M-9 170h18" /><path d="M-9 192h18" /><path d="M-9 214h18" /><path d="M-9 236h18" /></g><g class="don" style="animation-delay:-2s"><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#ff5a4e" transform="rotate(0)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#ffc928" transform="rotate(90)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#ff5a4e" transform="rotate(180)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#ffc928" transform="rotate(270)"/></g><circle r="17" fill="#fff"/><circle r="17" fill="#d9e4f2" clip-path="inset(50% 0 0 0)"/></g><g transform="translate(1455 470) scale(0.72)"><path d="M-25 0L-40 270H40L25 0Z" fill="#ff8273"/><path d="M4 0L10 270H40L25 0Z" fill="#e9604f"/><g stroke="#e8862b" stroke-width="5" fill="none"><path d="M-10 46V256M10 46V256"/><path d="M-9 60h18" /><path d="M-9 82h18" /><path d="M-9 104h18" /><path d="M-9 126h18" /><path d="M-9 148h18" /><path d="M-9 170h18" /><path d="M-9 192h18" /><path d="M-9 214h18" /><path d="M-9 236h18" /></g><g class="don" style="animation-delay:-5s"><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#2f9bf0" transform="rotate(0)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#ffc928" transform="rotate(90)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#2f9bf0" transform="rotate(180)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#ffc928" transform="rotate(270)"/></g><circle r="17" fill="#fff"/><circle r="17" fill="#d9e4f2" clip-path="inset(50% 0 0 0)"/></g><g transform="translate(330 520) scale(0.5)"><path d="M-25 0L-40 270H40L25 0Z" fill="#fff"/><path d="M4 0L10 270H40L25 0Z" fill="#dfe9f4"/><g stroke="#e8862b" stroke-width="5" fill="none"><path d="M-10 46V256M10 46V256"/><path d="M-9 60h18" /><path d="M-9 82h18" /><path d="M-9 104h18" /><path d="M-9 126h18" /><path d="M-9 148h18" /><path d="M-9 170h18" /><path d="M-9 192h18" /><path d="M-9 214h18" /><path d="M-9 236h18" /></g><g class="don" style="animation-delay:-1s"><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#2f9bf0" transform="rotate(0)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#8bd0ff" transform="rotate(90)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#2f9bf0" transform="rotate(180)"/><path d="M0 0C-26 -30 -24 -104 0 -122C24 -104 26 -30 0 0Z" fill="#8bd0ff" transform="rotate(270)"/></g><circle r="17" fill="#fff"/><circle r="17" fill="#d9e4f2" clip-path="inset(50% 0 0 0)"/></g>
+<path d="M0 720C220 630 420 650 640 700S1080 640 1290 690S1520 660 1600 680V900H0Z" fill="#7fcb62"/>
+<g transform="translate(60 730) scale(0.9)"><rect x="-7" y="-40" width="14" height="50" rx="6" fill="#a5672f"/><ellipse cy="-88" rx="46" ry="58" fill="#3fa04a"/><path d="M10 -145C62 -128 62 -44 6 -31C36 -60 36 -112 10 -145Z" fill="#338a40"/></g><g transform="translate(1540 715) scale(1.05)"><rect x="-7" y="-40" width="14" height="50" rx="6" fill="#a5672f"/><ellipse cy="-88" rx="46" ry="58" fill="#3fa04a"/><path d="M10 -145C62 -128 62 -44 6 -31C36 -60 36 -112 10 -145Z" fill="#338a40"/></g><g transform="translate(1290 712) scale(0.7)"><rect x="-7" y="-40" width="14" height="50" rx="6" fill="#a5672f"/><ellipse cy="-88" rx="46" ry="58" fill="#57b552"/><path d="M10 -145C62 -128 62 -44 6 -31C36 -60 36 -112 10 -145Z" fill="#45a146"/></g><g transform="translate(425 690) scale(0.6)"><rect x="-7" y="-40" width="14" height="50" rx="6" fill="#a5672f"/><ellipse cy="-88" rx="46" ry="58" fill="#57b552"/><path d="M10 -145C62 -128 62 -44 6 -31C36 -60 36 -112 10 -145Z" fill="#45a146"/></g>
+<path d="M0 800C260 740 520 760 800 770S1340 740 1600 780V900H0Z" fill="#5bb84f"/></svg>
+  <div class="balon" aria-hidden="true"><i style="left:8%;--c:#ff5a4e;--d:19s;--g:3s;--b:1"></i><i style="left:27%;--c:#ffc928;--d:24s;--g:15s;--b:0.7"></i><i style="left:46%;--c:#2f9bf0;--d:28s;--g:8s;--b:0.55"></i><i style="left:71%;--c:#b06bf2;--d:22s;--g:19s;--b:0.8"></i></div>
+  <nav aria-label="Sayfa bölümleri"><a class="ad" href="#ozgecmis"><img src="media/gorkem.jpg" alt="" width="640" height="640">Görkem Zeybek</a><a href="#filmler">Filmler</a><a href="#karakterler">Karakterler</a><a class="az" href="#video">Diğer işler</a><a href="#ozgecmis">Özgeçmiş</a><a href="#iletisim">İletişim</a></nav>
+  <div class="soz">
+    <h1>Çocuklar için çizgi film yapıyorum</h1>
+    <p>Karakterlerim burada dans ediyor. Birine dokun, zıplasın!</p>
+    <div class="go"><a class="ana" href="#filmler">Filmleri izle</a><button type="button" data-muzik aria-pressed="false">Müziği aç</button><button type="button" data-asistan>Asistanla konuş</button></div>
   </div>
-  <img src="media/zero-kahvalti.jpg" alt="Yeşil maskot Zero, kahvaltı masasında iki çocukla birlikte" width="1280" height="720">
+  <div class="oyun" aria-hidden="true">
+    <span class="k arka" data-k="neodim" style="--x:9%;--mx:11%;--h:62%;--b:3%;--v:23vw;--mv:37vw"></span><span class="k arka" data-k="praseo" style="--x:78%;--mx:38%;--h:50%;--b:3%;--v:20vw;--mv:31vw"></span><span class="k arka" data-k="ayi" style="--x:93%;--mx:78%;--h:60%;--b:2%;--v:24vw;--mv:38vw"></span>
+    <svg class="tepecik" viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M0 26C60 2 110 8 170 24S290 2 330 8S380 20 400 14V200H0Z" fill="#6cc257"/></svg><svg class="cimen" viewBox="0 0 1600 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C200 4 420 30 640 22S1100 2 1300 24S1530 16 1600 26V130H0Z" fill="#46a945"/><path d="M0 74C260 44 520 74 800 62S1320 52 1600 72V130H0Z" fill="#3b9a3f"/></svg><svg class="cicek" viewBox="0 0 1600 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g transform="translate(503 81)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(1497 87)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff8fb0"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(337 67)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(60 87)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff5a4e"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(612 110)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(474 95)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff5a4e"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(757 79)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(237 78)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(72 103)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff8fb0"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(576 74)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(654 80)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff5a4e"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(1518 85)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(1260 83)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff5a4e"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(814 94)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#fff"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(384 77)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff8fb0"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g><g transform="translate(593 67)"><path d="M0 0V-20" stroke="#2f8a3c" stroke-width="4"/><g fill="#ff5a4e"><circle cx="-7" cy="-26" r="7"/><circle cx="7" cy="-26" r="7"/><circle cx="0" cy="-34" r="7"/><circle cx="0" cy="-19" r="7"/></g><circle cy="-26" r="5" fill="#ffd94a"/></g></svg>
+    <span class="k" data-k="boy" style="--x:22%;--mx:17%;--h:72%;--b:9%;--v:26vw;--mv:45vw"></span>
+    <span class="k" data-k="gado" style="--x:36%;--mx:37%;--h:44%;--b:3%;--v:17vw;--mv:28vw"></span>
+    <span class="k" data-k="zero" style="--x:49%;--mx:54%;--h:86%;--b:6%;--v:31vw;--mv:50vw"></span>
+    <span class="k" data-k="girl" style="--x:63%;--mx:85%;--h:72%;--b:9%;--v:26vw;--mv:44vw"></span>
+  </div>
 </header>
 
 <main>
-<section class="band" id="cocuk"><div class="in">
-  <div class="head"><h2>Çocuklar için animasyon</h2><p>Tanıdık bir karakter ve çocuğun kendi hayatından sahneler. Yapay zekâ araçları çok hızlı değiştiği için her işin yapım tarihini de yazdım.</p></div>
-  <div class="lead">
-    <video controls preload="none" playsinline poster="media/dedektif-zero.jpg" src="media/dedektif-zero.mp4" aria-label="Dedektif Zero, Görünmeyen İsraf"></video>
-    <div><h3>Dedektif Zero: Görünmeyen İsraf</h3>
-      <p class="date">Aralık 2026</p>
-      <p>Yeşil maskot Zero, iki çocukla birlikte banyoda, kahvaltı masasında ve mutfakta saklanan israfın izini sürüyor. Karakterler sahneden sahneye aynı kalıyor, maskot yeni bölümleri taşıyabiliyor.</p>
-      <p class="role" style="margin-top:12px">Senaryo, karakter tasarımı, yapay zekâ ile animasyon, kurgu. 2 dk 10 sn</p></div>
+<section class="band" id="filmler"><div class="in">
+  <div class="head"><h2>Filmler</h2><p>Birini seç, televizyonda oynasın. Yapay zekâ araçları çok hızlı değiştiği için her filmin yapım tarihini de yazdım.</p></div>
+  <div class="tv">
+    <div>
+      <div class="kasa">
+        <svg class="anten" viewBox="0 0 150 110" aria-hidden="true"><path d="M70 108L22 14M80 108L128 14" stroke="#8a3a1d" stroke-width="8" stroke-linecap="round"/><circle cx="22" cy="14" r="13" fill="#2f9bf0"/><circle cx="128" cy="14" r="13" fill="#fff"/><path d="M38 110a37 30 0 0 1 74 0Z" fill="#8a3a1d"/></svg>
+        <span class="k tepe" data-k="gado" aria-hidden="true"></span>
+        <video id="ekran" controls preload="none" playsinline poster="media/dedektif-zero.jpg" src="media/dedektif-zero.mp4" aria-label="Dedektif Zero: Görünmeyen İsraf"></video>
+        <div class="dugme" aria-hidden="true"><b></b><b></b></div>
+      </div>
+      <div class="yazi" id="yazi" aria-live="polite"></div>
+    </div>
+    <div class="liste" id="liste"></div>
   </div>
-  <div class="g g2" id="kids"></div>
+  <div class="sira"><h3>Yakında bu ekranda</h3><div id="sira"></div></div>
 </div></section>
 
-
+<section class="band" id="karakterler"><div class="in">
+  <div class="head"><h2>Karakterlerle tanış</h2><p>Hepsi filmlerimden. Dokunduğun karakter zıplıyor.</p><div class="go" style="justify-content:start;margin-top:10px"><button type="button" data-muzik aria-pressed="false">Müziği aç</button></div></div>
+  <div class="kadro" id="kadro"></div>
+</div></section>
 
 <section class="band" id="video"><div class="in">
-  <div class="head"><h2>Video prodüksiyon ve sosyal medya</h2><p>Tanıtım filmleri, dikey seriler ve hareketli grafik işleri.</p></div>
+  <div class="head"><h2>Diğer video işleri</h2><p>Tanıtım filmleri, sosyal medya için dikey seriler ve hareketli grafik işleri.</p></div>
   <div class="g g3" id="promo"></div>
   <h3 class="sub">Sosyal medya için dikey videolar</h3>
   <div class="g g3 tall" id="tall"></div>
@@ -121,8 +197,9 @@ dl{margin:0}dt{font-weight:600}dd{margin:0 0 14px;color:var(--mute)}
   <div class="g g2" id="motion"></div>
 </div></section>
 
-<section class="band" id="ozgecmis" style="border-top:2px solid var(--line)"><div class="in">
-  <div class="head"><h2>Özgeçmiş</h2></div>
+<section class="band" id="ozgecmis"><div class="in">
+  <div class="ben"><img src="media/gorkem.jpg" alt="Görkem Zeybek" width="640" height="640"><div><h2>Ben Görkem</h2>
+    <p>2022’den beri video ve sosyal medya içerikleri üretiyorum. Kimya ve biyokimya okudum; enerji, kimya ve çevre konularını çocukların severek izleyeceği karakterlere ve kısa hikâyelere dönüştürüyorum. Bu sayfadaki işlerin senaryosu, görsel üretimi, animasyonu ve kurgusu bana ait.</p></div></div>
   <div class="cv">
     <div>
       <h3>İş deneyimi</h3>
@@ -149,21 +226,46 @@ dl{margin:0}dt{font-weight:600}dd{margin:0 0 14px;color:var(--mute)}
 </div></section>
 </main>
 
-<footer class="band deep" id="iletisim"><div class="in">
-  <h2>İletişim</h2>
+<footer id="iletisim">
+  <svg class="gece" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#fff"><circle cx="936" cy="296" r="4" opacity="0.8"/><circle cx="1050" cy="310" r="2" opacity="0.5"/><circle cx="1058" cy="253" r="2" opacity="0.5"/><circle cx="924" cy="165" r="2" opacity="0.5"/><circle cx="1113" cy="424" r="2" opacity="1"/><circle cx="821" cy="241" r="2" opacity="1"/><circle cx="139" cy="40" r="2" opacity="0.5"/><circle cx="960" cy="177" r="4" opacity="1"/><circle cx="1351" cy="152" r="4" opacity="1"/><circle cx="1562" cy="127" r="3" opacity="0.5"/><circle cx="1579" cy="65" r="4" opacity="0.5"/><circle cx="146" cy="18" r="2" opacity="0.5"/><circle cx="439" cy="36" r="4" opacity="0.8"/><circle cx="1461" cy="213" r="4" opacity="0.5"/><circle cx="1169" cy="332" r="2" opacity="1"/><circle cx="691" cy="17" r="4" opacity="0.5"/><circle cx="1457" cy="61" r="2" opacity="0.5"/><circle cx="962" cy="418" r="4" opacity="0.5"/><circle cx="1406" cy="296" r="2" opacity="0.8"/><circle cx="1052" cy="107" r="2" opacity="0.8"/><circle cx="1328" cy="206" r="2" opacity="0.8"/><circle cx="871" cy="118" r="2" opacity="0.8"/><circle cx="1223" cy="165" r="2" opacity="0.5"/><circle cx="1242" cy="338" r="2" opacity="0.5"/><circle cx="914" cy="142" r="2" opacity="1"/><circle cx="800" cy="47" r="2" opacity="0.5"/><circle cx="1313" cy="134" r="2" opacity="1"/><circle cx="765" cy="200" r="4" opacity="0.5"/><circle cx="1212" cy="257" r="2" opacity="0.8"/><circle cx="1260" cy="137" r="2" opacity="0.5"/><circle cx="1524" cy="332" r="2" opacity="1"/><circle cx="805" cy="257" r="2" opacity="0.8"/><circle cx="233" cy="29" r="3" opacity="0.5"/><circle cx="1525" cy="370" r="4" opacity="0.8"/><circle cx="871" cy="315" r="4" opacity="0.8"/><circle cx="1075" cy="99" r="2" opacity="0.5"/><circle cx="1155" cy="344" r="2" opacity="0.8"/><circle cx="1543" cy="18" r="2" opacity="0.8"/><circle cx="852" cy="238" r="2" opacity="0.5"/><circle cx="1097" cy="302" r="2" opacity="0.5"/><circle cx="932" cy="179" r="2" opacity="1"/><circle cx="81" cy="19" r="4" opacity="0.8"/><circle cx="1445" cy="169" r="2" opacity="0.5"/><circle cx="1235" cy="335" r="2" opacity="0.8"/><circle cx="289" cy="47" r="2" opacity="0.8"/><circle cx="1128" cy="198" r="2" opacity="1"/></g><path d="M1352 62A92 92 0 1 0 1424 196A78 78 0 0 1 1352 62Z" fill="#ffe9a8"/><path d="M0 560C260 470 520 500 800 530S1330 460 1600 520V700H0Z" fill="#2b5d6b"/><path d="M0 620C300 560 620 600 900 600S1380 560 1600 600V700H0Z" fill="#23504f"/></svg>
+  <div class="in"><h2>İletişim</h2>
   <div class="call">
     <a href="mailto:seyidegorkemsahin@gmail.com">seyidegorkemsahin@gmail.com</a>
     <a href="https://www.linkedin.com/in/zeybekgorkem">linkedin.com/in/zeybekgorkem</a>
   </div>
-  <p style="margin-top:20px">Nilüfer, Bursa</p>
-</div></footer>
+  <p style="margin-top:12px">Nilüfer, Bursa</p></div>
+  <div class="oyun" aria-hidden="true">
+    <span class="k arka" data-k="oguz" style="--x:63%;--h:84%;--b:3%;--v:35vw"></span><span class="k arka" data-k="ruzgar" style="--x:14%;--h:62%;--b:4%;--v:25vw"></span>
+    <svg class="cimen" viewBox="0 0 1600 130" preserveAspectRatio="none"><path d="M0 34C200 4 420 30 640 22S1100 2 1300 24S1530 16 1600 26V130H0Z" fill="#2f8a3c"/><path d="M0 74C260 44 520 74 800 62S1320 52 1600 72V130H0Z" fill="#287a36"/></svg>
+    <span class="k" data-k="zero" style="--x:38%;--h:74%;--b:6%;--v:34vw"></span><span class="k" data-k="abla" style="--x:84%;--h:88%;--b:6%;--v:38vw"></span>
+  </div>
+</footer>
 
 <script>
 {
+const $=id=>document.getElementById(id),put=(id,h)=>$(id).innerHTML=h.join('');
+const film=[
+ ['dedektif-zero','Dedektif Zero: Görünmeyen İsraf','Aralık 2026','Yeşil maskot Zero, iki çocukla birlikte banyoda, kahvaltı masasında ve mutfakta saklanan israfın izini sürüyor.','Senaryo, karakter tasarımı, yapay zekâ ile animasyon, kurgu. 2 dk 10 sn'],
+ ['23-nisan','23 Nisan','Nisan 2026','Bulutların üstünde, rüzgâr gülleri ve güneş panelleriyle dolu bir bayram yeri.','Senaryo, animasyon, kurgu. 1 dk 9 sn'],
+ ['anneler-gunu','Anneler Günü','Mayıs 2026','Enerjisi biten bir çocuk ve onu her sarıldığında yeniden dolduran annesi.','Senaryo, animasyon, kurgu. 1 dk 6 sn']];
+const yaz=f=>$('yazi').innerHTML=`<h3>${f[1]}</h3><p class="date">${f[2]}</p><p class="ne">${f[3]}</p><p class="role">${f[4]}</p>`;
+put('liste',film.map((f,i)=>`<button type="button" aria-pressed="${!i}"><img src="media/${f[0]}.jpg" alt="" loading="lazy"><span><h3>${f[1]}</h3><span class="date">${f[2]}</span></span></button>`));
+yaz(film[0]);
+const ek=$('ekran'),bt=[...$('liste').children];
+bt.forEach((b,i)=>b.addEventListener('click',()=>{const f=film[i];bt.forEach(o=>o.setAttribute('aria-pressed',o===b));yaz(f);ek.poster=`media/${f[0]}.jpg`;ek.src=`media/${f[0]}.mp4`;ek.setAttribute('aria-label',f[1]);ek.play().catch(()=>{});if(innerWidth<900)ek.scrollIntoView({block:'center'})}));
+put('sira',[['isigi-kapat','Işığı Kapat','Haziran 2026','62%'],['ruzgar','Rüzgâr türbini','Nisan 2026','60%'],['neodim','Neodim','Kasım 2025','50%'],['gado','Gadolinyum','Kasım 2025','86%'],['praseo','Praseodim','Kasım 2025','50%'],['lantan','Lantan','Kasım 2025','20%']].map(([f,t,y,x])=>`<figure><img src="media/${f}.jpg" alt="${t} filminden bir kare" loading="lazy" style="object-position:${x} 40%"><figcaption><b>${t}</b>${y}</figcaption></figure>`));
+const k=(n,x,h,b=0)=>`<span class="k" data-k="${n}" style="--x:${x}%;--h:${h}%;--b:${b}%"></span>`;
+put('kadro',[
+ ['#ffc928','Zero','Dedektif Zero’nun yeşil maskotu. Evde saklanan israfı buluyor.',k('zero',50,66,9)],
+ ['#ff7d6e','Bayram çocukları','23 Nisan filminde bulutların üstünde dans ediyorlar.',k('boy',33,64,7)+k('girl',68,64,7)],
+ ['#8bdcff','Gadolinyum','Türbin fabrikasında çocuğa yol gösteren mavi, büyük kulaklı G.',k('gado',50,66,9)],
+ ['#ffc928','Praseodim','Eski bir kimya laboratuvarında ortaya çıkan yeşil kristal.',k('praseo',50,70)],
+ ['#8bdcff','Küçük madenci','Neodim filminde kristal mağarasını geziyor.',k('neodim',50,74)],
+ ['#a8e59a','Ayı ile ağaç','Işığı Kapat filminde karanlıktaki kıza sarılıyorlar.',k('ayi',50,68)],
+ ['#ff9fbd','Zero’nun arkadaşları','Zero ile birlikte israfın izini sürüyorlar.',k('oguz',36,66)+k('abla',69,68,6)],
+ ['#a8e59a','Rüzgârı fark eden çocuk','Parkta esen rüzgârın peşinden gidiyor.',k('ruzgar',50,60)]
+].map(([c,t,d,p])=>`<button type="button" data-zipla style="--c:${c}"><span class="daire"><span class="alt" aria-hidden="true">${p}</span></span><h3>${t}</h3><p>${d}</p></button>`));
 const vid=(f,t,y,d,r)=>`<article><video controls preload="none" playsinline poster="media/${f}.jpg" src="media/${f}.mp4" aria-label="${t}"></video><h3>${t}</h3><p class="date">${y}</p><p>${d}</p><p class="role">${r}</p></article>`;
-const put=(id,h)=>document.getElementById(id).innerHTML=h.join('');
-
-
 put('promo',[
  vid('flowcity','FlowCity','Kasım 2026','Taksi platformunu tek bir yolculuk üzerinden anlatan ürün filmi.','Senaryo, görsel üretim, arayüz animasyonu, kurgu'),
  vid('kentin-gozu','Kentin Gözü','Kasım 2026','Çöp kamyonlarındaki kameralarla şehirdeki sorunları bulan ürünün tanıtımı.','Senaryo, görsel üretim, animasyon, kurgu'),
@@ -179,6 +281,7 @@ const vs=[...document.querySelectorAll('video')];
 vs.forEach(v=>v.addEventListener('play',()=>vs.forEach(o=>o!==v&&o.pause())));
 }
 </script>
+<script src="dans.js"></script>
 <section id="asistan" role="dialog" aria-labelledby="as-title" hidden>
   <div class="top"><span id="as-orb" aria-hidden="true"></span><h2 id="as-title">Görkem’in asistanı</h2><button id="as-close" type="button" aria-label="Kapat">×</button></div>
   <p id="as-status" role="status">Görkem’in işlerini, deneyimini ve kullandığı araçları sesli sorabilirsin.</p>
