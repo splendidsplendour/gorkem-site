@@ -80,11 +80,12 @@ nav .ad img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 4px #fff}
 
 /* karakterler */
 #karakterler{background:var(--deep);color:#fff}#karakterler :focus-visible{outline-color:var(--sun)}
-.kadro{--a:clamp(14px,2.4vw,34px);display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(64px,6.6vw,92px) var(--a);padding-top:44px}.kadro button{width:calc((100% - 3*var(--a))/4)}
-.kadro button{border:0;background:none;padding:0;display:grid;justify-items:center;align-content:start;gap:4px;text-align:center}
+.kadro{--a:clamp(14px,2.4vw,34px);display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(64px,6.6vw,92px) var(--a);padding-top:44px}.kadro>*{width:calc((100% - 3*var(--a))/4)}
+.kadro>*{border:0;color:inherit;text-decoration:none;background:none;padding:0;display:grid;justify-items:center;align-content:start;gap:4px;text-align:center}
 .daire{position:relative;width:100%;aspect-ratio:1;display:block;margin-bottom:16px}
 .daire::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--c)}
 .alt{position:absolute;inset:-40% -14% 0;border-radius:0 0 50% 50%/0 0 36% 36%;clip-path:inset(-10% -10% 0 -10% round 0 0 50% 50%/0 0 36% 36%)}
+.senin .daire{display:grid;place-items:center;font:800 clamp(72px,10vw,150px)/1 "Baloo 2",sans-serif;color:var(--sun)}.senin .daire::before{background:none;border:4px dashed var(--sun)}
 .kadro h3{font-size:clamp(20px,1.9vw,26px)}.kadro p{font-size:16px;color:#dfe5ff}
 
 /* diğer işler */
@@ -111,7 +112,7 @@ footer{position:relative;background:linear-gradient(#141a5e,#3a3fa6);color:#fff;
 .call a{font:700 clamp(19px,2.3vw,30px)/1.35 "Baloo 2",sans-serif;text-underline-offset:6px;overflow-wrap:anywhere;padding:7px 0}
 footer .oyun{min-height:clamp(240px,30vw,360px);margin:0 calc(-1*max(5vw,16px))}
 
-@media(max-width:900px){.sahne .k{height:min(var(--h),calc(var(--v)*1.35))}.tv{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.cv{grid-template-columns:minmax(0,1fr)}.sira div{grid-template-columns:repeat(3,minmax(0,1fr))}.kadro button{width:calc((100% - var(--a))/2)}}
+@media(max-width:900px){.sahne .k{height:min(var(--h),calc(var(--v)*1.35))}.tv{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.cv{grid-template-columns:minmax(0,1fr)}.sira div{grid-template-columns:repeat(3,minmax(0,1fr))}.kadro>*{width:calc((100% - var(--a))/2)}}
 @media(max-width:640px){nav{gap:0 18px;justify-content:center}nav .ad{width:100%;margin:0;justify-content:center}nav a:not(.ad){font-size:16px}.soz p{font-size:17px}.go a,.go button{min-height:48px;padding:2px 20px 0;font-size:18px}.go .ana{font-size:19px}
 .genis{display:none}.sahne .k{left:var(--mx);height:min(var(--h),var(--mv))}.sahne .arka{bottom:44%}.tepecik{display:block!important}.sahne{min-height:min(100svh,860px)}.sahne .oyun{min-height:370px}
 .g3,.g2{grid-template-columns:minmax(0,1fr)}.tall video{max-height:none}.kasa{border-radius:30px}.kasa video{border-radius:20px}.anten{width:96px;left:10%}.ben{grid-template-columns:minmax(0,1fr)}.kadro p{font-size:15px}.liste button{grid-template-columns:minmax(0,112px) minmax(0,1fr)}}
@@ -185,7 +186,7 @@ footer .oyun{min-height:clamp(240px,30vw,360px);margin:0 calc(-1*max(5vw,16px))}
 </div></section>
 
 <section class="band" id="karakterler"><div class="in">
-  <div class="head"><h2>Karakterlerle tanış</h2><p>Bu sayfanın kendi kadrosu. Hepsi Blender’da sıfırdan yapıldı, her birinin rigi ve dansı ayrı. Dokunduğun karakter zıplıyor.</p><div class="go" style="justify-content:start;margin-top:10px"><button type="button" data-muzik aria-pressed="false">Müziği aç</button></div></div>
+  <div class="head"><h2>İstediğiniz karakteri yaratalım</h2><p>Aşağıdakiler yalnızca birkaç örnek, yüzlercesi daha mümkün. Çocuk, hayvan, robot ya da markanızın maskotu: siz anlatın, sıfırdan tasarlayıp canlandıralım.</p><div class="go" style="justify-content:start;margin-top:10px"><a class="ana" href="mailto:seyidegorkemsahin@gmail.com?subject=Karakter%20fikrim">Karakterinizi anlatın</a><button type="button" data-muzik aria-pressed="false">Müziği aç</button></div></div>
   <div class="kadro" id="kadro"></div>
 </div></section>
 
@@ -264,7 +265,7 @@ put('kadro',[
  ['#8bdcff','Fındık','Kurnaz sincap. O fındığı nereden bulduğunu asla söylemez.',k('findik',42,66,6)],
  ['#ffc928','Boncuk','Havalı DJ. Altı kolu var, biri hep plakta.',k('boncuk',50,62,7)],
  ['#ff9fbd','Bulut','Uykucu kuzu. Dans ederken bile uyuklar.',k('bulut',50,68,6)]
-].map(([c,t,d,p])=>`<button type="button" data-zipla style="--c:${c}"><span class="daire"><span class="alt" aria-hidden="true">${p}</span></span><h3>${t}</h3><p>${d}</p></button>`));
+].map(([c,t,d,p])=>`<button type="button" data-zipla style="--c:${c}"><span class="daire"><span class="alt" aria-hidden="true">${p}</span></span><h3>${t}</h3><p>${d}</p></button>`).concat(`<a class="senin" href="mailto:seyidegorkemsahin@gmail.com?subject=Karakter%20fikrim"><span class="daire" aria-hidden="true">?</span><h3>Sizin karakteriniz</h3><p>Sıradaki sizinki olsun.</p></a>`));
 const vid=(f,t,y,d,r)=>`<article><video controls preload="none" playsinline poster="media/${f}.jpg" src="media/${f}.mp4" aria-label="${t}"></video><h3>${t}</h3><p class="date">${y}</p><p>${d}</p><p class="role">${r}</p></article>`;
 put('promo',[
  vid('flowcity','FlowCity','Kasım 2026','Taksi platformunu tek bir yolculuk üzerinden anlatan ürün filmi.','Senaryo, görsel üretim, arayüz animasyonu, kurgu'),
