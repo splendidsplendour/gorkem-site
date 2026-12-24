@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Görkem Zeybek</title>
+<meta name="description" content="Görkem Zeybek: çocuk animasyonu, video prodüksiyon ve kurgu. Portfolyo ve özgeçmiş.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10163f);--ink:light-dark(#151a45,#eef1ff);--mute:light-dark(#4b5180,#b9c0ee);--line:light-dark(#d9dcf0,#313a78);--deep:#24308f;--deep2:#1b2473;--sun:#ffd03b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.4vw,60px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:23px;font-weight:600}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+a:focus-visible,video:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+img,video{display:block;width:100%;border-radius:14px}
+video{background:#0b0f30}
+.in{max-width:1240px;margin:auto}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.deep{background:var(--deep);color:#fff}
+.hero{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.hero>img{height:100%;min-height:560px;object-fit:cover;object-position:52% 40%;min-height:560px;object-fit:cover;object-position:50% 40%;border-radius:0}
+.say{padding:clamp(24px,3vw,40px) clamp(20px,4vw,64px) clamp(32px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;gap:22px}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:auto}
+nav a{padding:10px 0;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.me{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}.me img{width:clamp(104px,11vw,156px);height:auto;aspect-ratio:1;border-radius:50%;flex:none;box-shadow:0 0 0 4px var(--sun)}
+.edu b{font-weight:600;color:var(--sun)}
+.date{font-weight:600}.lead .date{margin-bottom:8px}
+.job{font:600 clamp(20px,2.2vw,26px)/1.25 "Baloo 2",sans-serif;color:var(--sun)}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;font-weight:600;text-decoration:none;background:var(--sun);color:#151a45}
+.go a+a{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.head{display:grid;gap:12px;margin-bottom:32px}
+.head p{color:var(--mute)}.deep .head p{color:#dfe3ff}
+.lead{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center;margin-bottom:44px}
+.lead h3{font-size:30px;margin-bottom:12px}
+.g{display:grid;gap:32px 24px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.job,.say p{text-wrap:pretty}.job{text-wrap:balance}
+article{display:flex;flex-direction:column;gap:8px}
+article h3{margin-top:8px}
+article video,article>img{aspect-ratio:16/9;object-fit:cover}
+.tall video{aspect-ratio:9/16;max-height:600px}
+.role{font-size:15px;color:var(--mute)}.deep .role{color:#dfe3ff}
+.sub{margin:52px 0 22px;font-size:26px}
+.cv{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.cv h3{font-size:26px;margin-bottom:18px}
+.xp{padding:20px 0;border-top:2px solid var(--line)}
+.xp b{display:block;font:600 21px/1.25 "Baloo 2",sans-serif}
+.xp span{color:var(--mute)}
+.xp ul{margin:10px 0 0;padding-left:20px}
+.side>div+div{margin-top:36px}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 14px;color:var(--mute)}
+.call{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;column-gap:64px;gap:24px;margin-top:32px}
+.call a{font:600 clamp(18px,2vw,24px)/1.4 "Baloo 2",sans-serif;text-underline-offset:6px;overflow-wrap:anywhere;display:block;padding:6px 0}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero>img{order:-1;min-height:0;height:min(52vw,420px)}.lead,.cv{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.call{grid-template-columns:minmax(0,1fr);gap:12px}}
+@media(max-width:560px){.g3,.g2{grid-template-columns:minmax(0,1fr)}.tall video{max-height:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.go button{font:600 17px/1 Figtree,"Segoe UI",sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:#fff;color:#151a45;cursor:pointer}
+#asistan[hidden],#as-asks[hidden]{display:none}
+#asistan{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:20;width:min(380px,calc(100vw - 32px));max-height:calc(100dvh - 40px);overflow:auto;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:20px;background:var(--bg);color:var(--ink);border:2px solid var(--line);box-shadow:0 18px 50px #0006}
+#asistan .top{display:flex;align-items:center;gap:14px}
+#asistan h2{font-size:23px;flex:1}
+#asistan button:focus-visible,.go button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+#as-close{width:44px;height:44px;margin:-8px -8px -8px 0;border:0;border-radius:50%;background:none;color:inherit;font:400 28px/1 Figtree,sans-serif;cursor:pointer}
+#as-orb{--v:0;width:46px;height:46px;flex:none;border-radius:50%;background:var(--deep);display:grid;place-items:center}
+#as-orb::after{content:"";width:20px;height:20px;border-radius:50%;background:var(--sun);transform:scale(calc(1 + var(--v)*.9));transition:transform .1s}
+#asistan[data-state=connecting] #as-orb::after{animation:as-wait 1s ease-in-out infinite alternate}
+@keyframes as-wait{to{transform:scale(1.5)}}
+#as-status{font-weight:600}
+#as-log{display:flex;flex-direction:column;gap:8px;max-height:min(260px,34dvh);overflow:auto;font-size:16px}
+#as-log:empty{display:none}
+#as-log p{padding:9px 13px;border-radius:14px;max-width:88%}
+.as-bot{background:var(--deep);color:#fff;align-self:flex-start}
+.as-me{background:var(--line);align-self:flex-end}
+#as-asks{display:flex;flex-wrap:wrap;gap:8px}
+#as-asks button{font:600 15px/1.25 Figtree,sans-serif;text-align:left;min-height:44px;padding:8px 14px;border-radius:22px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer}
+#as-main{font:600 17px/1 Figtree,"Segoe UI",sans-serif;min-height:50px;border:0;border-radius:25px;background:var(--sun);color:#151a45;cursor:pointer}
+#asistan .note{font-size:14px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){#as-orb::after{animation:none!important;transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="say">
+    <nav aria-label="Sayfa bölümleri"><a href="#cocuk">Çocuk işleri</a><a href="#video">Video işleri</a><a href="#ozgecmis">Özgeçmiş</a><a href="#iletisim">İletişim</a></nav>
+    <div class="me"><img src="media/gorkem.jpg" alt="Görkem Zeybek" width="640" height="640"><div><h1>Görkem Zeybek</h1>
+    <p class="job">Çocuk animasyonu, video prodüksiyon ve kurgu</p></div></div>
+    <p class="edu"><b>Kimya lisans</b> Anadolu Üniversitesi<br><b>Biyokimya yüksek lisans</b> İstanbul Üniversitesi</p>
+    <p>2022’den beri video ve sosyal medya içerikleri üretiyorum. Bilim eğitimimle enerji, kimya ve çevre konularını çocukların severek izleyeceği karakterlere ve kısa hikâyelere dönüştürüyorum. Bu sayfadaki işlerin senaryosu, görsel üretimi, animasyonu ve kurgusu bana ait.</p>
+    <div class="go"><a href="#cocuk">İşleri izle</a><a href="#ozgecmis">Özgeçmişi gör</a><button type="button" data-asistan>Asistanla konuş</button></div>
+  </div>
+  <img src="media/zero-kahvalti.jpg" alt="Yeşil maskot Zero, kahvaltı masasında iki çocukla birlikte" width="1280" height="720">
+</header>
+
+<main>
+<section class="band" id="cocuk"><div class="in">
+  <div class="head"><h2>Çocuklar için animasyon</h2><p>Tanıdık bir karakter ve çocuğun kendi hayatından sahneler. Yapay zekâ araçları çok hızlı değiştiği için her işin yapım tarihini de yazdım.</p></div>
+  <div class="lead">
+    <video controls preload="none" playsinline poster="media/dedektif-zero.jpg" src="media/dedektif-zero.mp4" aria-label="Dedektif Zero, Görünmeyen İsraf"></video>
+    <div><h3>Dedektif Zero: Görünmeyen İsraf</h3>
+      <p class="date">Aralık 2026</p>
+      <p>Yeşil maskot Zero, iki çocukla birlikte banyoda, kahvaltı masasında ve mutfakta saklanan israfın izini sürüyor. Karakterler sahneden sahneye aynı kalıyor, maskot yeni bölümleri taşıyabiliyor.</p>
+      <p class="role" style="margin-top:12px">Senaryo, karakter tasarımı, yapay zekâ ile animasyon, kurgu. 2 dk 10 sn</p></div>
+  </div>
+  <div class="g g2" id="kids"></div>
+</div></section>
+
+
+
+<section class="band" id="video"><div class="in">
+  <div class="head"><h2>Video prodüksiyon ve sosyal medya</h2><p>Tanıtım filmleri, dikey seriler ve hareketli grafik işleri.</p></div>
+  <div class="g g3" id="promo"></div>
+  <h3 class="sub">Sosyal medya için dikey videolar</h3>
+  <div class="g g3 tall" id="tall"></div>
+  <h3 class="sub">3B hareketli grafik, kişisel projeler</h3>
+  <div class="g g2" id="motion"></div>
+</div></section>
+
+<section class="band" id="ozgecmis" style="border-top:2px solid var(--line)"><div class="in">
+  <div class="head"><h2>Özgeçmiş</h2></div>
+  <div class="cv">
+    <div>
+      <h3>İş deneyimi</h3>
+      <div class="xp"><b>Yapay Zekâ Video Yapımcısı ve Kurgucu</b><span>Torya Ajans Medya, Bursa (uzaktan). Ocak 2025 – bugün</span>
+        <ul><li>TikTok ve sosyal medya için yapay zekâ destekli kısa videolar</li><li>Video senaryosu, kurgu ve teslim</li><li>Müşterilerin resmî hesapları için içerik</li></ul></div>
+      <div class="xp"><b>Sosyal Medya Yöneticisi</b><span>Awkay Technologies (uzaktan). Kasım 2022 – Ocak 2025</span>
+        <ul><li>Sosyal medya kanalları için kısa videolar</li><li>Sosyal medya tasarımları ve görselleri</li><li>X (Twitter) paylaşımları ve blog yazıları</li></ul></div>
+      <div class="xp"><b>İçerik Üreticisi</b><span>HODI Holding Game &amp; App Factory. Ağustos 2022 – Şubat 2023</span>
+        <ul><li>Sosyal medya kanalları için kısa videolar</li><li>Sosyal medya tasarımları ve görselleri</li><li>X (Twitter) paylaşımları</li></ul></div>
+    </div>
+    <div class="side">
+      <div><h3>Eğitim</h3><dl>
+        <dt>Biyokimya yüksek lisans</dt><dd>İstanbul Üniversitesi, 2019 – 2021</dd>
+        <dt>Kimya lisans</dt><dd>Anadolu Üniversitesi, 2011 – 2018</dd></dl></div>
+      <div><h3>Programlar</h3><dl>
+        <dt>Kurgu ve hareketli grafik</dt><dd>Adobe Premiere Pro, Adobe After Effects, CapCut</dd>
+        <dt>3B modelleme ve animasyon</dt><dd>Blender</dd>
+        <dt>Görsel tasarım</dt><dd>Adobe Photoshop</dd>
+        <dt>Yapay zekâ ile görüntü ve video</dt><dd>Seedance, Higgsfield, Google Flow (Veo), ComfyUI (Wan)</dd>
+        <dt>Yapay zekâ ile ses ve müzik</dt><dd>ElevenLabs, Suno</dd></dl></div>
+      <div><h3>Diller</h3><dl><dt>Türkçe</dt><dd>Ana dil</dd><dt>İngilizce</dt><dd>Profesyonel düzeyde</dd></dl></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band deep" id="iletisim"><div class="in">
+  <h2>İletişim</h2>
+  <div class="call">
+    <a href="mailto:seyidegorkemsahin@gmail.com">seyidegorkemsahin@gmail.com</a>
+    <a href="https://www.linkedin.com/in/zeybekgorkem">linkedin.com/in/zeybekgorkem</a>
+  </div>
+  <p style="margin-top:20px">Nilüfer, Bursa</p>
+</div></footer>
+
+<script>
+{
+const vid=(f,t,y,d,r)=>`<article><video controls preload="none" playsinline poster="media/${f}.jpg" src="media/${f}.mp4" aria-label="${t}"></video><h3>${t}</h3><p class="date">${y}</p><p>${d}</p><p class="role">${r}</p></article>`;
+const put=(id,h)=>document.getElementById(id).innerHTML=h.join('');
+
+
+put('promo',[
+ vid('flowcity','FlowCity','Kasım 2026','Taksi platformunu tek bir yolculuk üzerinden anlatan ürün filmi.','Senaryo, görsel üretim, arayüz animasyonu, kurgu'),
+ vid('kentin-gozu','Kentin Gözü','Kasım 2026','Çöp kamyonlarındaki kameralarla şehirdeki sorunları bulan ürünün tanıtımı.','Senaryo, görsel üretim, animasyon, kurgu'),
+ vid('sehrin-gizemleri','Şehrin Gizemleri','Kasım 2026','Kenti oyunla keşfettiren uygulama için sinematik çekimler ve 3B harita.','Senaryo, görsel üretim, 3B harita animasyonu, kurgu')]);
+put('tall',[
+ vid('duman-1','Duman Avcısı: Makara','Aralık 2026','Tütünün reklamlardaki parlak yüzünden bugünkü gerçeğine uzanan bölüm.','Dört bölümlük sağlık serisi. Senaryo, görsel üretim, animasyon, kurgu'),
+ vid('duman-2','Duman Avcısı: Pasif içicilik','Aralık 2026','Gece bir evin içinde gezinen dumanın peşinden giden bölüm.','Aynı seriden. Senaryo, görsel üretim, animasyon, kurgu'),
+ vid('sugar','How Much Sugar?','Aralık 2026','Bir kutu koladaki şekeri, ekranı dolduran küplerle gösteren kısa video.','Kişisel proje. 3B animasyon, yapay zekâ seslendirme. İngilizce, 24 sn')]);
+put('motion',[
+ vid('one-tap','300 bildirim','Aralık 2026','Telefonu gömen 300 bildirim ve onları ayıklayan bir uygulama için konsept reklam.','Konsept, senaryo, 3B animasyon, ses. İngilizce, 30 sn'),
+ vid('too-many-words','Too Many Words','Aralık 2026','Karmaşık bir mesajın sadeleşmesini yalnızca harflerle anlatan 3B tipografi.','Konsept, 3B harf animasyonu, kurgu. İngilizce, 30 sn')]);
+const vs=[...document.querySelectorAll('video')];
+vs.forEach(v=>v.addEventListener('play',()=>vs.forEach(o=>o!==v&&o.pause())));
+}
+</script>
+<section id="asistan" role="dialog" aria-labelledby="as-title" hidden>
+  <div class="top"><span id="as-orb" aria-hidden="true"></span><h2 id="as-title">Görkem’in asistanı</h2><button id="as-close" type="button" aria-label="Kapat">×</button></div>
+  <p id="as-status" role="status">Görkem’in işlerini, deneyimini ve kullandığı araçları sesli sorabilirsin.</p>
+  <div id="as-log"></div>
+  <div id="as-asks" hidden><button type="button">Çocuklar için neler yaptı?</button><button type="button">Hangi programları kullanıyor?</button><button type="button">Kimya eğitimi işine nasıl yarıyor?</button></div>
+  <button id="as-main" type="button">Konuşmayı başlat</button>
+  <p class="note">Karşındaki bir yapay zekâ. Mikrofonun yalnızca konuşma sürerken açık, sesin Vapi üzerinden işlenir. Ses kaydı alınmaz, konuşmanın yazısı saklanabilir. Konuşma en fazla 3 dakika sürer.</p>
+</section>
+<script>window.ASISTAN={"publicKey":"508b0aec-c566-49a3-a2d2-55c67f43fbab","assistantId":"8fb01364-a00d-40d4-8a8e-df5b5e724887"}</script>
+<script src="asistan.js" defer></script>
+</body>
+</html>
