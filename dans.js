@@ -14,7 +14,7 @@ const C={
  oguz:{kesik:1,w:348,h:628,boyun:.6,bas:.11,sal:.045,hop:.045,kol:[],kalca:.18,faz:.6},
  ruzgar:{kesik:1,w:374,h:428,boyun:.2,bas:.12,sal:.03,hop:.05,kol:[],kalca:0,yavas:1}
 };
-const PADX=.3,PADT=.34,NX=16,NY=22,smooth=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+const PADX=.17,PADT=.32,NX=14,NY=18,smooth=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 const gc=document.createElement('canvas');let gl=null,pr,ub,ib,vb,img={};
 try{gl=gc.getContext('webgl',{premultipliedAlpha:true,alpha:true,antialias:true})}catch(e){}
 if(gl){
@@ -94,13 +94,15 @@ function draw(o,beat,now){
  x.drawImage(gc,0,gc.height-H,W,H,0,0,W,H);
 }
 const all=[...document.querySelectorAll('[data-k]')].map(el=>{const cv=el.appendChild(document.createElement('canvas'));return{el,k:el.dataset.k,cv,cx:cv.getContext('2d'),on:false,jump:0}});
-const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.75:2);
+const dpr=Math.min(devicePixelRatio||1,1.5);
 const fit=o=>{const c=C[o.k],h=o.el.clientHeight;if(!h)return;const w=h*(c.w/c.h);o.el.style.width=w+'px';
  const H=h*(1+PADT),W=w+h*PADX*2;o.cv.width=Math.round(W*dpr);o.cv.height=Math.round(H*dpr);o.cv.style.cssText=`width:${W}px;height:${H}px;left:${-h*PADX}px`;if(still)draw(o,0,0)};
 const ro=new ResizeObserver(es=>es.forEach(e=>fit(e.target._o)));
 const io=new IntersectionObserver(es=>es.forEach(e=>{const o=e.target._o;o.on=e.isIntersecting;if(o.on)load(o.k).then(()=>fit(o))}),{rootMargin:'120px'});
 all.forEach(o=>{o.el._o=o;ro.observe(o.el);io.observe(o.el);
  (o.el.closest('[data-zipla]')||o.el).addEventListener('click',()=>{if(still)return;o.jump=performance.now()/1000;if(timer)bell(ac.currentTime,76+all.indexOf(o)%5*2,.2)})});
-const loop=ms=>{const now=ms/1000;lastBeat=timer?Math.max(0,(ac.currentTime-t0)*BPM/60):now*BPM/60-offset;for(const o of all)if(o.on)draw(o,lastBeat,now);requestAnimationFrame(loop)};
+// Yavaş cihazda karakterlerin yarısı bir karede, yarısı sonrakinde çizilir.
+let son=0,ort=16,sira=0,yari=false;
+const loop=ms=>{const now=ms/1000;if(son){const g=ms-son;if(g<200)ort+=(g-ort)*.04}son=ms;if(++sira>90&&ort>21)yari=true;lastBeat=timer?Math.max(0,(ac.currentTime-t0)*BPM/60):now*BPM/60-offset;let n=0;for(const o of all)if(o.on&&(!yari||(n+++sira)%2))draw(o,lastBeat,now);requestAnimationFrame(loop)};
 if(!still)requestAnimationFrame(loop);
 }
