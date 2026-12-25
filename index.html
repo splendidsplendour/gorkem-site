@@ -207,7 +207,7 @@ footer .oyun{min-height:clamp(240px,30vw,360px);margin:0 calc(-1*max(5vw,16px))}
     <div class="kasa">
       <svg class="anten" viewBox="0 0 150 110" aria-hidden="true"><path d="M70 108L22 14M80 108L128 14" stroke="#8a3a1d" stroke-width="8" stroke-linecap="round"/><circle cx="22" cy="14" r="13" fill="#2f9bf0"/><circle cx="128" cy="14" r="13" fill="#fff"/><path d="M38 110a37 30 0 0 1 74 0Z" fill="#8a3a1d"/></svg>
       <span class="k tepe" data-k="fare-pilot" aria-hidden="true"></span>
-      <div class="cam" id="cam"><video id="ekran" controls preload="none" playsinline poster="media/dedektif-zero.jpg" src="media/dedektif-zero.mp4" aria-label="Dedektif Zero: Görünmeyen İsraf"></video></div>
+      <div class="cam" id="cam"><video id="ekran" controls preload="none" playsinline poster="media/maden-nedir.jpg" src="media/maden-nedir.mp4" aria-label="Maden Nedir?"></video></div>
       <div class="dugme" aria-hidden="true"><b></b><b></b></div>
     </div>
     <div><div class="yazi" id="yazi" aria-live="polite"></div><div class="sonra"><h4>Sıradaki</h4><div class="liste" id="liste"></div></div></div>
@@ -338,7 +338,8 @@ const $=id=>document.getElementById(id),put=(id,h)=>$(id).innerHTML=h.join('');
 {id:"19-mayis",ad:"19 Mayıs",ta:"Mayıs 2026",ne:"Sabah bayrağıyla evden çıkan iki çocuk, parkta koştukça birer gence dönüşüyor.",sn:83},
 {id:"30-agustos",ad:"30 Ağustos",ta:"Ağustos 2026",ne:"Dört arkadaş balonlarla süslü meydanda dans ediyor, güneş panelleri ve rüzgâr türbinleri arasında koşuyor.",sn:84}]]
 ];/*SON*/
-const film=raf.flatMap(r=>r[1]),sure=s=>[s/60|0?`${s/60|0} dk`:'',s%60?`${s%60} sn`:''].filter(Boolean).join(' ');
+// televizyon bu filmle açılır, ardından raflardaki sıra gelir
+const ILK='maden-nedir',film=raf.flatMap(r=>r[1]).sort((a,b)=>(b.id===ILK)-(a.id===ILK)),sure=s=>[s/60|0?`${s/60|0} dk`:'',s%60?`${s%60} sn`:''].filter(Boolean).join(' ');
 const kucuk=f=>`<img src="media/${f.id}-k.jpg" alt="" loading="lazy" width="480" height="270">`,ad=f=>`<b>${f.ad}</b><span class="date">${f.ta}</span>`;
 // raftaki kartları satırlara eşit böler (9 film: 4 + 5), her kart için satırındaki kart sayısı
 const satir=(c,k)=>{const r=Math.ceil(c/k),a=[];for(let i=0;i<r;i++){const n=Math.floor((c+i)/r);for(let j=0;j<n;j++)a.push(n)}return a};
